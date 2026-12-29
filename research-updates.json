@@ -1,0 +1,26 @@
+[
+  {
+    "name": "JED Model",
+    "datedStatus": "2025 framework · MSc assessment in progress",
+    "documentedAdvance": "My current research explores whether reconstructive interviews can make expert editorial decisions explicit and assess the coverage of JED.",
+    "question": null,
+    "nextMilestone": null,
+    "related": "jed-model.html"
+  },
+  {
+    "name": "Web Model",
+    "datedStatus": "2026 · research design",
+    "documentedAdvance": "Repetition or Consensus? distinguishes repeated exposure from independent agreement between sources in a proposed experiment.",
+    "question": null,
+    "nextMilestone": null,
+    "related": "#publications"
+  },
+  {
+    "name": "AI research",
+    "datedStatus": "2025 prototype · future research",
+    "documentedAdvance": "Agent A was documented at PCST 2025. My next research direction is decision-aware AI grounded in professional expertise.",
+    "question": null,
+    "nextMilestone": null,
+    "related": "jed-model.html"
+  }
+]

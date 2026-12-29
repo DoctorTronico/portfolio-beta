@@ -1,0 +1,307 @@
+{
+  "projects": [
+    [
+      "Doctor Trónico",
+      "Program",
+      "s",
+      "Writing|Multimedia|Public Engagement|Digital / Interactive|Events",
+      "An independent Spanish-language science communication initiative, connecting memes, journalism and public astronomy through curiosity and critical thinking.",
+      "dt",
+      "dt2",
+      "https://doctortronico.com/"
+    ],
+    [
+      "Invisible Refugees",
+      "Project",
+      "rs",
+      "Writing|Research / Data|Digital / Interactive",
+      "A collaborative investigation into climate-related displacement, combining testimony, scientific evidence and legal analysis.",
+      "",
+      "",
+      "https://www.weavenews.org/stories/2025/9/3/the-invisible-refugees"
+    ],
+    [
+      "Presidential Campaign",
+      "Project / Role",
+      "t",
+      "Media Relations|Writing|Multimedia|Digital / Interactive|Training",
+      "Strategic communication experience in a national political campaign, spanning editorial planning, messaging and media relations.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate Documentaries",
+      "Collection",
+      "rs",
+      "Multimedia|Writing|Research / Data",
+      "Two documentary projects examining climate change from different perspectives: Andean glaciers and the communication of climate risk.",
+      "film",
+      "film2",
+      ""
+    ],
+    [
+      "The JED Model",
+      "Research Framework",
+      "rs",
+      "AI|Research / Data|Writing|Digital / Interactive",
+      "A preliminary framework for making the consequential decisions behind science journalism explicit and examinable.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Saving Rivers and Lakes",
+      "Project / Role",
+      "st",
+      "Media Relations|Writing|Public Engagement",
+      "Press and communications work connecting freshwater conservation, communities and public audiences.",
+      "",
+      "",
+      "https://savingriversandlakes.org/"
+    ],
+    [
+      "Ciencia Picante",
+      "Project / Format",
+      "s",
+      "Multimedia|Public Engagement|Writing",
+      "An interview format in which scientific ideas, personal stories and increasingly spicy chicken wings share the table.",
+      "cp",
+      "cp2",
+      ""
+    ],
+    [
+      "Media for Peace",
+      "Project / Role",
+      "r",
+      "Research / Data|Writing",
+      "Research assistance in a collaborative project on the role of media in peace and conflict.",
+      "",
+      "",
+      "https://dtecbw.de/home/forschung/media-for-peace-m4p-en"
+    ],
+    [
+      "New City, New Self",
+      "Event",
+      "st",
+      "Events|Public Engagement",
+      "A co-organised public panel exploring migrant mental health and access to support in Germany.",
+      "",
+      "",
+      "https://youtu.be/g_tOXhMmZ3I"
+    ],
+    [
+      "Space Werewolf",
+      "Project",
+      "rs",
+      "Public Engagement|Research / Data",
+      "A co-designed social-deduction game that brings cooperation, resource decisions and uncertainty into space science engagement.",
+      "game",
+      "",
+      ""
+    ],
+    [
+      "LUX:plorations",
+      "Project",
+      "rs",
+      "Writing",
+      "Spanish-language editing and localisation for an academic science comics initiative; the Spanish contribution is not yet published.",
+      "",
+      "",
+      "https://sciencecomics.uni.lu/"
+    ],
+    [
+      "Visual SciComm",
+      "Collection",
+      "st",
+      "Digital / Interactive|Multimedia|Public Engagement|Research / Data",
+      "Experiments in digital storytelling and visual science communication, from public health data to misinformation.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Jicamarca Citizen Science",
+      "Project",
+      "rs",
+      "Public Engagement|Research / Data|Digital / Interactive",
+      "A proposed citizen science approach to ionogram scaling and public participation in ionospheric research.",
+      "poster",
+      "",
+      "https://youtu.be/ivnKAdnuK0A"
+    ],
+    [
+      "SOCIMEP",
+      "Program",
+      "rs",
+      "Training|Public Engagement|Writing",
+      "Science and health communication teaching and workshops for medical students and health professionals.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Selected Writing",
+      "Collection",
+      "rst",
+      "Writing",
+      "Selected journalism, creative science writing, scripts and research, organised around evidence and clear communication.",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "details": {
+    "Doctor Trónico": [
+      [
+        "From broadcast to public engagement",
+        "Founded in 2018 as a strategic partner of Manzana Escéptica, Doctor Trónico combined television production and a dedicated segment with its own digital presence. Domingos Lunáticos brought informal astronomy to Lima on Sundays in 2019–2020."
+      ],
+      [
+        "A digital community",
+        "Historical records show 35,000+ followers in 2022 and reported reach above three million in December 2021. By December 2026, the project recorded 2,400+ memes and 500+ articles and columns. These are output and reach measures, not evidence of learning."
+      ],
+      [
+        "From practice to research",
+        "The experience of creating science content and engaging with audiences led me to ask how communication choices can foster curiosity, critical thinking and evidence-informed decisions."
+      ]
+    ],
+    "Invisible Refugees": [
+      [
+        "The investigation",
+        "Published by Weave News on 3 September 2025, this collaborative investigation examines climate-related displacement and gaps in European protection, drawing on personal accounts, expert interviews and legal context."
+      ],
+      [
+        "Editorial and reporting contribution",
+        "I contributed to the collaborative investigation and editorial coordination. Published byline: Aurora Alliegro, Shekufe Ranjbar, Munnazzah Raza and Alessandro Strobbe."
+      ]
+    ],
+    "Presidential Campaign": [
+      [
+        "Professional experience",
+        "My work combined editorial planning, messaging, coordination and media relations in a national campaign. The portfolio presents only a general professional overview; confidential materials and internal figures are not disclosed."
+      ]
+    ],
+    "Climate Documentaries": [
+      [
+        "Forget about blueberries",
+        "A documentary about warming, tropical Andean glaciers and the consequences for the communities that depend on them."
+      ],
+      [
+        "Why don’t we look up?",
+        "A documentary examining how the film Don’t Look Up! represents climate communication and why its message merits a critical look."
+      ]
+    ],
+    "The JED Model": [
+      [
+        "From roles to decisions · M.A. thesis, 2025",
+        "The Journalistic Expertise Deconstruction Model offers a preliminary literature-derived taxonomy of consequential editorial choices. It is a theoretical framework, not an empirically validated instrument."
+      ],
+      [
+        "Related research · EXPLAIN–ENHANCE–ENGAGE",
+        "Agent A was documented at PCST 2025: a literature-based RAG prototype drawing on 37 papers, 43 knowledge units and six dialogue flows. An expertise-based second pipeline and comparative evaluation were proposed, not completed."
+      ],
+      [
+        "Related research · Repetition or Consensus?",
+        "A separate 2026 experimental design distinguishes repeated exposure, dependent relay and independent agreement across sources. No empirical findings are reported."
+      ],
+      [
+        "Current research",
+        "My current M.Sc. research explores whether reconstructive interviews can elicit and organise the situated decisions of science journalists. The analysis and refinement of JED are in progress."
+      ]
+    ],
+    "Saving Rivers and Lakes": [
+      [
+        "Communication for conservation",
+        "As part of the press and communications work, I helped coordinate external communication for an environmental NGO concerned with freshwater conservation and engagement with communities."
+      ]
+    ],
+    "Ciencia Picante": [
+      [
+        "Science meets hot sauce",
+        "Inspired by Hot Ones, Ciencia Picante combines conversations with researchers, personal storytelling and progressively hotter chicken wings."
+      ],
+      [
+        "The interview behind the interview",
+        "Guest research, narrative planning and the design of questions are connected to communication objectives. I presented the format and methodology at Science Talk 2023."
+      ]
+    ],
+    "Media for Peace": [
+      [
+        "Research assistance",
+        "At Universität der Bundeswehr München, I supported the Media for Peace project through data analysis, research reporting and the visual presentation of findings. The institutional project page describes the wider research programme; no unpublished data are reproduced here."
+      ]
+    ],
+    "New City, New Self": [
+      [
+        "A conversation about migration and mental health",
+        "I helped organise a panel on migrant mental health and pathways to support in Germany. The recorded event brings the discussion into a public setting."
+      ]
+    ],
+    "Space Werewolf": [
+      [
+        "Designing uncertainty",
+        "Co-designed with Rashmi, the game combines station-building, resource constraints and hidden roles to invite players into a science-related experience."
+      ],
+      [
+        "From paper to prototype",
+        "Two iterations, two internal alpha sessions and three initial beta tests are documented. The design evolved from eight missions to five station systems."
+      ],
+      [
+        "What testing revealed",
+        "Observation informed revisions to hand size, resource replacement and balance. Learning and critical-thinking effects have not been established."
+      ]
+    ],
+    "LUX:plorations": [
+      [
+        "Spanish-language science comics",
+        "I contributed Spanish-language editing and localisation to the University of Luxembourg science comics initiative. My Spanish contribution is not yet published; the project site presents the wider initiative."
+      ]
+    ],
+    "Visual SciComm": [
+      [
+        "InformApp",
+        "A prototype for digital science communication addressing misinformation. It is not a launched application."
+      ],
+      [
+        "Dengue: Is Peru Ready?",
+        "A data scrollytelling project connecting the geography of dengue with climate and public health in Peru."
+      ],
+      [
+        "VacunaCheck",
+        "Science communication and misinformation-related advisory work, focused on presenting evidence in an accessible form."
+      ]
+    ],
+    "Jicamarca Citizen Science": [
+      [
+        "Crowdsourcing ionogram scaling",
+        "A proposed method connecting public participation with ionospheric research through the Zooniverse platform."
+      ],
+      [
+        "Participation strategy",
+        "Our co-authored CEDAR 2021 poster discusses how curiosity, informal learning and opportunities to contribute to research could support participation. It describes a proposed approach rather than measured outcomes."
+      ]
+    ],
+    "SOCIMEP": [
+      [
+        "Training and facilitation",
+        "Science and health communication courses and workshops for medical students and health professionals, connecting communication principles with practical decisions and cases."
+      ]
+    ],
+    "Selected Writing": [
+      [
+        "Creative writing and journalism",
+        "A selection of science columns, scripts and investigative journalism, alongside academic contributions. The collection brings together different ways to explain, question and contextualise evidence."
+      ],
+      [
+        "Published research",
+        "The 2023 peer-reviewed JCOM article examines science communication training in higher medical education in Peru. Find the full reference and paper in Research & Writing."
+      ]
+    ]
+  },
+  "routes": {
+    "Doctor Trónico": "doctor-tronico.html",
+    "The JED Model": "jed-model.html",
+    "Space Werewolf": "space-werewolf.html"
+  }
+}
